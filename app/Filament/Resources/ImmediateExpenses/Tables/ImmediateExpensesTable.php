@@ -59,7 +59,7 @@ class ImmediateExpensesTable
                         'pago'     => 'success',
                     }),
             ])
-            ->defaultSort('title', 'desc')
+            ->defaultSort('pay_day', 'desc')
             ->filters([
                 Filter::make('month')
                     ->schema([
