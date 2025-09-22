@@ -1,6 +1,6 @@
 <x-filament-widgets::widget>
     <x-filament::section>
-        <div class="grid grid-cols-4 gap-4">
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-4">
 
             @foreach($banks as $bank)
                 <div class="shadow rounded-lg flex flex-col gap-2 p-4" style="background-color: {{ $bank['color'] }}">

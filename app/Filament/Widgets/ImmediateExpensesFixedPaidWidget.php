@@ -20,7 +20,10 @@ class ImmediateExpensesFixedPaidWidget extends TableWidget
 {
     use InteractsWithPageFilters;
 
-    protected int | string | array $columnSpan = 3;
+    protected int | string | array $columnSpan = [
+        'default' => 'full',
+        'lg'      => 3
+    ];
 
     public function table(Table $table): Table
     {
